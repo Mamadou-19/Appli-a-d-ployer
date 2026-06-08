@@ -8,6 +8,10 @@ export const db = mysql.createConnection({
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME,
+<<<<<<< HEAD
+=======
+  port: process.env.DB_PORT,
+>>>>>>> cd2bca0931aa240281643c69ecc9462c0073ef52
 });
 
 db.connect((err) => {
